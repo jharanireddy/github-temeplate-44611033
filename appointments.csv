@@ -1,0 +1,29 @@
+appointment_id,patient_name,doctor,department,date,time,status
+1,Ravi Kumar,Dr. Meena,Cardiology,2026-12-05,09:30,Booked
+2,,Dr. Suresh,Orthopedics,2026-12-05,10:30,Available
+3,Priya Nair,Dr. Latha,Pediatrics,2026-12-05,11:00,Booked
+4,,Dr. Karthik,General Medicine,2026-12-05,14:00,Available
+5,Anita Sharma,Dr. Karthik,General Medicine,2026-12-06,09:00,Booked
+6,,Dr. Meena,Cardiology,2026-12-06,10:00,Available
+7,Arun Raj,Dr. Suresh,Orthopedics,2026-12-06,11:30,Booked
+8,,Dr. Latha,Pediatrics,2026-12-06,15:00,Available
+9,Divya Menon,Dr. Latha,Pediatrics,2026-12-07,09:30,Booked
+10,Vijay Anand,Dr. Meena,Cardiology,2026-12-07,10:30,Booked
+11,,Dr. Suresh,Orthopedics,2026-12-07,12:00,Available
+12,Sneha Iyer,Dr. Karthik,General Medicine,2026-12-07,14:30,Booked
+13,,Dr. Meena,Cardiology,2026-12-08,09:00,Available
+14,Mohan Das,Dr. Suresh,Orthopedics,2026-12-08,10:00,Booked
+15,,Dr. Latha,Pediatrics,2026-12-08,11:30,Available
+16,Lakshmi Devi,Dr. Karthik,General Medicine,2026-12-08,15:00,Booked
+17,John Peter,Dr. Meena,Cardiology,2026-12-09,09:30,Booked
+18,,Dr. Karthik,General Medicine,2026-12-09,10:30,Available
+19,Nisha Rao,Dr. Latha,Pediatrics,2026-12-09,12:00,Booked
+20,,Dr. Suresh,Orthopedics,2026-12-09,14:00,Available
+21,Harish Babu,Dr. Suresh,Orthopedics,2026-12-10,09:30,Booked
+22,,Dr. Meena,Cardiology,2026-12-10,11:00,Available
+23,Meera Krishnan,Dr. Karthik,General Medicine,2026-12-10,11:30,Booked
+24,,Dr. Latha,Pediatrics,2026-12-10,15:30,Available
+25,Sanjay Kumar,Dr. Latha,Pediatrics,2026-12-11,09:00,Booked
+26,,Dr. Meena,Cardiology,2026-12-11,10:30,Available
+27,Deepa Raj,Dr. Suresh,Orthopedics,2026-12-11,12:00,Booked
+28,,Dr. Karthik,General Medicine,2026-12-11,14:00,Available
