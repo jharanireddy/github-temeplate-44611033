@@ -24,6 +24,12 @@ button to show the full list.
 
 ## Demo video
 
+
+
+https://github.com/user-attachments/assets/5dc093fe-d3c7-4cb8-b6f7-d64dde0061fa
+
+
+
 <video controls width="720">
   <source src="assets/fleet-maintenance-demo.mp4" type="video/mp4">
 </video>
